@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>John Perl Studio — Matcha Sudoku</title>
+  <style>
+    :root {
+      --bg: #F6F1E5;
+      --card: #FCF9F0;
+      --border: #D5B887;
+      --text: #2B3E1D;
+      --muted: #6C6352;
+      --accent: #3F6325;
+      --amber: #E66A17;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    main {
+      width: 100%;
+      max-width: 600px;
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 6px 20px rgba(43, 62, 29, 0.08);
+    }
+    .badge {
+      display: inline-block;
+      background: #E2EED6;
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 12px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 8px; font-size: 30px; color: var(--accent); }
+    .sub { margin: 0 0 22px; color: var(--muted); font-size: 15px; line-height: 1.6; }
+    .features {
+      text-align: left;
+      background: #EFE7D4;
+      border-radius: 16px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+    }
+    .features ul { margin: 0; padding-left: 20px; line-height: 1.8; font-size: 14.5px; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    a.btn {
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 14px;
+      border: 1.5px solid var(--accent);
+      color: var(--accent);
+      background: #fff;
+    }
+    a.btn.primary {
+      background: var(--accent);
+      color: #fff;
+    }
+    footer {
+      margin-top: 22px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">John Perl Studio</div>
+    <h1>🍵 Matcha Sudoku</h1>
+    <p class="sub">
+      Clean, calm Japanese-inspired Sudoku crafted for pure focus.<br />
+      Zero mid-game ads. 100% offline play.
+    </p>
+    <div class="features">
+      <ul>
+        <li>4 soothing themes: Matcha Tea, Zen Paper, Porcelain Light &amp; Sumi Dark</li>
+        <li>3-step logical Smart Hints &amp; 1-tap 16-Technique visual guide</li>
+        <li>6 logic-graded difficulties (Fast to Extreme) + Daily Challenge</li>
+        <li>No banner clutter &amp; no forced mid-game pop-up ads</li>
+      </ul>
+    </div>
+    <div class="links">
+      <a class="btn primary" href="/privacy-policy.html">Privacy Policy</a>
+      <a class="btn" href="mailto:jumpott@gmail.com">Contact Support</a>
+    </div>
+    <footer>© 2026 John Perl Studio • Contact: jumpott@gmail.com</footer>
+  </main>
+</body>
+</html>
